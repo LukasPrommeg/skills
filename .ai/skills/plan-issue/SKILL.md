@@ -1,5 +1,5 @@
 ---
-name: plan
+name: plan-issue
 description: 'Plan how to resolve a GitHub issue without implementing it. Use when given an issue and a planning trigger such as fab-plan or fab-auto-plan; create a timestamped plan, manage its branch and issue labels, and report or request review.'
 argument-hint: 'Issue data, including repository, issue number, and trigger label'
 user-invocable: true
